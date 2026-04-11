@@ -10,20 +10,22 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
+    <link rel="stylesheet" href="./assets/style.css" />
   </head>
-  <body class="bg-dark p-3">
+  <body class="bg-dark">
     <header>
       <nav
         class="navbar bg-dark border-bottom border-body navbar-expand-lg"
         data-bs-theme="dark"
       >
         <div class="container-fluid">
-          <img
-            src="./assets/netflix_logo.png"
-            alt="netflix_logo"
-            class=""
-            style="width: 100px"
-          />
+          <a href="https://www.netflix.com/"
+            ><img
+              src="./assets/netflix_logo.png"
+              alt="netflix_logo"
+              class=""
+              style="width: 100px"
+          /></a>
           <button
             class="navbar-toggler"
             type="button"
@@ -38,7 +40,7 @@
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
               <li class="nav-item">
-                <a class="nav-link" href="#">Home</a>
+                <a class="nav-link" href="./homepage.html">Home</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="#">TV Shows</a>
@@ -98,23 +100,30 @@
               width="35px"
               class="rounded-1 mx-1"
             />
-            <li class="nav-item dropdown">
-              <a
-                class="nav-link dropdown-toggle text-light"
-                href="#"
-                role="button"
-                data-bs-toggle="dropdown"
-                aria-expanded="false"
-              >
-              </a>
-              <ul class="dropdown-menu dropdown-menu-lg-end">
-                <li><a class="dropdown-item" href="#">Manage Profile</a></li>
-                <li><a class="dropdown-item" href="#">Account</a></li>
-                <li><a class="dropdown-item" href="#">Settings</a></li>
-                <li><hr class="dropdown-divider" /></li>
-                <li><a class="dropdown-item" href="#">Log Out</a></li>
-              </ul>
-            </li>
+
+            <a
+              class="nav-link dropdown-toggle text-light"
+              href="#"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+            </a>
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <li>
+                <a class="dropdown-item" href="./profilepage.html"
+                  >Manage Profile</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item" href="./profilepage.html">Account</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="./settingspage.html">Settings</a>
+              </li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><a class="dropdown-item" href="#">Log Out</a></li>
+            </ul>
           </div>
         </div>
       </nav>
@@ -125,7 +134,17 @@
         <div class="d-flex flex-row align-items-center">
           <h1>TV Shows</h1>
           <div>
-            <div class="dropdown ms-4">
+            <select
+              class="form-select custom-select bg-black text-light rounded-1 ms-4"
+            >
+              <option selected disabled hidden>Genres</option>
+              <option value="1">Action</option>
+              <option value="2">Romance</option>
+              <option value="3">Adventure</option>
+              <option value="4">Anime</option>
+              <option value="5">Comedy</option>
+            </select>
+            <!-- <div class="dropdown ms-4">
               <button
                 class="btn btn-secondary dropdown-toggle bg-black"
                 type="button"
@@ -141,7 +160,7 @@
                 </li>
                 <li><a class="dropdown-item text-light" href="#">Comedy</a></li>
               </ul>
-            </div>
+            </div> -->
           </div>
         </div>
         <div>
@@ -186,42 +205,42 @@
                     <img
                       src="./assets/media/media0.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media1.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media10.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media11.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media12.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media13.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                 </div>
@@ -235,42 +254,42 @@
                     <img
                       src="./assets/media/media14.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media15.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media16.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media17.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media18.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media19.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                 </div>
@@ -283,42 +302,42 @@
                     <img
                       src="./assets/media/media20.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media21.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media22.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media23.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media24.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media25.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                 </div>
@@ -362,42 +381,42 @@
                     <img
                       src="./assets/media/media32.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media31.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media30.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media29.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media28.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media27.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                 </div>
@@ -411,42 +430,42 @@
                     <img
                       src="./assets/media/media26.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media25.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media24.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media23.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media22.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media21.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                 </div>
@@ -459,42 +478,42 @@
                     <img
                       src="./assets/media/media20.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media19.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media18.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media17.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media16.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media15.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                 </div>
@@ -538,42 +557,42 @@
                     <img
                       src="./assets/media/media2.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media3.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media4.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media5.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media6.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media7.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                 </div>
@@ -587,42 +606,42 @@
                     <img
                       src="./assets/media/media8.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media9.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media21.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media29.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media16.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media20.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                 </div>
@@ -635,42 +654,42 @@
                     <img
                       src="./assets/media/media27.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media30.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media25.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media23.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media28.jpg"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                   <div class="col-12 col-sm-6 col-md-4 col-lg-2">
                     <img
                       src="./assets/media/media31.webp"
                       alt="thumbnail"
-                      class="d-block w-100 rounded-1"
+                      class="d-block w-100 thumbnail rounded-1"
                     />
                   </div>
                 </div>
@@ -752,7 +771,7 @@
             viewBox="0 0 16 16"
           >
             <path
-              d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+              d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100  0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
             />
           </svg>
         </div>

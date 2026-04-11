@@ -3,27 +3,29 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Homepage</title>
+    <title>Profile</title>
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
+    <link rel="stylesheet" href="./assets/style.css" />
   </head>
-  <body class="bg-dark p-3">
+  <body class="bg-dark">
     <header>
       <nav
         class="navbar bg-dark border-bottom border-body navbar-expand-lg"
         data-bs-theme="dark"
       >
         <div class="container-fluid">
-          <img
-            src="./assets/netflix_logo.png"
-            alt="netflix_logo"
-            class=""
-            style="width: 100px"
-          />
+          <a href="https://www.netflix.com/"
+            ><img
+              src="./assets/netflix_logo.png"
+              alt="netflix_logo"
+              class=""
+              style="width: 100px"
+          /></a>
           <button
             class="navbar-toggler"
             type="button"
@@ -38,7 +40,7 @@
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
               <li class="nav-item">
-                <a class="nav-link" href="#">Home</a>
+                <a class="nav-link" href="./homepage.html">Home</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="#">TV Shows</a>
@@ -80,49 +82,168 @@
                 <a class="nav-link text-light" href="#">KIDS</a>
               </ul>
             </li>
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="16"
-              height="16"
-              fill="currentColor"
-              class="bi bi-bell-fill text-light mx-1"
-              viewBox="0 0 16 16"
-            >
-              <path
-                d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2m.995-14.901a1 1 0 1 0-1.99 0A5 5 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901"
-              />
-            </svg>
+
             <img
               src="./assets/avatar.png"
               alt="avatar"
               width="35px"
               class="rounded-1 mx-1"
             />
-            <li class="nav-item dropdown">
-              <a
-                class="nav-link dropdown-toggle text-light"
-                href="#"
-                role="button"
-                data-bs-toggle="dropdown"
-                aria-expanded="false"
-              >
-              </a>
-              <ul class="dropdown-menu dropdown-menu-lg-end">
-                <li><a class="dropdown-item" href="#">Manage Profile</a></li>
-                <li><a class="dropdown-item" href="#">Account</a></li>
-                <li><a class="dropdown-item" href="#">Settings</a></li>
-                <li><hr class="dropdown-divider" /></li>
-                <li><a class="dropdown-item" href="#">Log Out</a></li>
-              </ul>
-            </li>
+
+            <a
+              class="nav-link dropdown-toggle text-light"
+              href="#"
+              role="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+            </a>
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <li>
+                <a class="dropdown-item" href="./profilepage.html"
+                  >Manage Profile</a
+                >
+              </li>
+              <li>
+                <a class="dropdown-item" href="./profilepage.html">Account</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="./settingspage.html">Settings</a>
+              </li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><a class="dropdown-item" href="#">Log Out</a></li>
+            </ul>
           </div>
         </div>
       </nav>
     </header>
     <main>
-        <div class="container-fluid">
-
+      <!-- Container main -->
+      <div class="container-fluid w-50">
+        <!-- Edit profile div -->
+        <div class="text-light">
+          <div>
+            <h1>Edit Profile</h1>
+            <hr />
+          </div>
+          <!-- Container profile settings -->
+          <div class="row">
+            <div class="col-12 col-lg-4">
+              <div class="position-relative">
+                <img
+                  src="./assets/avatar.png"
+                  alt="avatar"
+                  width="200px"
+                  class="img-fluid p-1"
+                />
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="25"
+                  height="25"
+                  fill="currentColor"
+                  class="bi bi-pencil-fill position-absolute bottom-0 start-0 m-3 p-1 border rounded-circle bg-black"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M12.854.146a.5.5 0 0 0-.707 0L10.5 1.793 14.207 5.5l1.647-1.646a.5.5 0 0 0 0-.708zm.646 6.061L9.793 2.5 3.293 9H3.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.207zm-7.468 7.468A.5.5 0 0 1 6 13.5V13h-.5a.5.5 0 0 1-.5-.5V12h-.5a.5.5 0 0 1-.5-.5V11h-.5a.5.5 0 0 1-.5-.5V10h-.5a.5.5 0 0 1-.175-.032l-.179.178a.5.5 0 0 0-.11.168l-2 5a.5.5 0 0 0 .65.65l5-2a.5.5 0 0 0 .168-.11z"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div class="col-12 col-lg-8">
+              <div class="w-100 d-flex flex-column justify-content-start p-1">
+                <div class="">
+                  <input
+                    type="text"
+                    class="form-control bg-secondary text-light border border-0 rounded-0 w-75"
+                    placeholder="Strive Student"
+                  />
+                  <div class="dropdown mb-2 mt-4 w-50">
+                    <p class="text-secondary mb-0 fs-5">Language:</p>
+                    <select
+                      class="form-select custom-select bg-black text-light rounded-0"
+                      aria-label="Default select example"
+                    >
+                      <option selected>English</option>
+                      <option value="1">Italian</option>
+                      <option value="2">Spanish</option>
+                      <option value="3">German</option>
+                      <option value="4">Russian</option>
+                      <option value="5">Chinese</option>
+                    </select>
+                  </div>
+                  <hr />
+                </div>
+                <div>
+                  <p class="text-secondary fs-5">Maturity Settings:</p>
+                  <button class="bg-secondary d-block text-light p-1">
+                    ALL MATURITY RATINGS
+                  </button>
+                  <p class="small my-3">
+                    Show titles of <strong>all maturity ratings</strong> for
+                    this profile.
+                  </p>
+                  <button
+                    type="button"
+                    class="btn btn-dark border border-secondary rounded-0 my-2 px-4 text-secondary"
+                  >
+                    EDIT
+                  </button>
+                  <hr />
+                </div>
+                <div>
+                  <p class="text-secondary fs-5">Autoplay controls</p>
+                  <div class="form-check">
+                    <input
+                      class="form-check-input bg-dark border-secondary"
+                      type="checkbox"
+                      value=""
+                      id="checkDefault"
+                    />
+                    <label class="form-check-label" for="checkDefault">
+                      Autoplay next epsidoe is a series on all devices.
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input
+                      class="form-check-input bg-dark border-secondary"
+                      type="checkbox"
+                      value=""
+                      id="checkChecked"
+                      checked
+                    />
+                    <label class="form-check-label" for="checkChecked">
+                      Autoplay previews while browsing on al devices.
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <hr />
+            <!-- Buttons group -->
+            <div class="d-flex justify-content-around w-100">
+              <button
+                type="button"
+                class="btn btn-light border border-secondary rounded-0 my-2 px-4 text-black w-25 mx-1"
+              >
+                SAVE
+              </button>
+              <button
+                type="button"
+                class="btn btn-dark border border-secondary rounded-0 my-2 px-4 text-secondary w-25 mx-1"
+              >
+                CANCEL
+              </button>
+              <button
+                type="button"
+                class="btn btn-dark border border-secondary rounded-0 my-2 px-4 text-secondary w-50 mx-1"
+              >
+                DELETE PROFILE
+              </button>
+            </div>
+          </div>
         </div>
+      </div>
     </main>
     <footer class="d-flex justify-content-center">
       <div class="container-fluid d-flex flex-column flex-wrap w-75">
