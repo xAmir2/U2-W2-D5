@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Homepage</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body class="bg-dark p-3">
+    <header>
+      <nav
+        class="navbar bg-dark border-bottom border-body navbar-expand-lg"
+        data-bs-theme="dark"
+      >
+        <div class="container-fluid">
+          <img
+            src="./assets/netflix_logo.png"
+            alt="netflix_logo"
+            class=""
+            style="width: 100px"
+          />
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">TV Shows</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Movies</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Recently Added</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">My List</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-2 bg-dark border-0"
+                type="search"
+                placeholder=""
+                aria-label="Search"
+              />
+              <button class="btn" type="submit">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-search text-light"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"
+                  />
+                </svg>
+              </button>
+            </form>
+            <li class="nav-item mx-1">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <a class="nav-link text-light" href="#">KIDS</a>
+              </ul>
+            </li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-bell-fill text-light mx-1"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2m.995-14.901a1 1 0 1 0-1.99 0A5 5 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901"
+              />
+            </svg>
+            <img
+              src="./assets/avatar.png"
+              alt="avatar"
+              width="35px"
+              class="rounded-1 mx-1"
+            />
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle text-light"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+              </a>
+              <ul class="dropdown-menu dropdown-menu-lg-end">
+                <li><a class="dropdown-item" href="#">Manage Profile</a></li>
+                <li><a class="dropdown-item" href="#">Account</a></li>
+                <li><a class="dropdown-item" href="#">Settings</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#">Log Out</a></li>
+              </ul>
+            </li>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="text-light p-3">
+      <!-- Hero -->
+      <div class="d-flex justify-content-between align-items-center p-2">
+        <div class="d-flex flex-row align-items-center">
+          <h1>TV Shows</h1>
+          <div>
+            <div class="dropdown ms-4">
+              <button
+                class="btn btn-secondary dropdown-toggle bg-black"
+                type="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Genres
+              </button>
+              <ul class="dropdown-menu bg-dark">
+                <li><a class="dropdown-item text-light" href="#">Action</a></li>
+                <li>
+                  <a class="dropdown-item text-light" href="#">Romance</a>
+                </li>
+                <li><a class="dropdown-item text-light" href="#">Comedy</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div>
+          <button type="button" class="btn btn-outline-secondary btn-sm m-0">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="14"
+              height="14"
+              viewBox="0 0 20 20"
+            >
+              <path
+                fill="currentColor"
+                d="M2 4.75A.75.75 0 0 1 2.75 4h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 4.75Zm0 10.5a.75.75 0 0 1 .75-.75h7.5a.75.75 0 0 1 0 1.5h-7.5a.75.75 0 0 1-.75-.75ZM2 10a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 10Z"
+              />
+            </svg>
+          </button>
+
+          <button type="button" class="btn btn-outline-secondary btn-sm m-0">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="14"
+              height="14"
+              viewBox="0 0 20 20"
+            >
+              <path
+                fill="currentColor"
+                d="M3 3h5v5H3V3zm9 0h5v5h-5V3zM3 12h5v5H3v-5zm9 0h5v5h-5v-5z"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <!-- Carousel -->
+      <div class="container-fluid my-4">
+        <h3>Trending Now</h3>
+        <div id="carouselTrending" class="carousel slide my-4">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="container-fluid">
+                <div class="row g-2">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media0.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media1.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media10.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media11.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media12.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media13.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="container-fluid">
+                <div class="row g-2">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media14.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media15.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media16.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media17.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media18.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media19.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="container-fluid">
+                <div class="row g-2">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media20.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media21.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media22.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media23.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media24.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media25.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#carouselTrending"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#carouselTrending"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="container-fluid my-5">
+        <h3>Watch it Again</h3>
+        <div id="carouselAgain" class="carousel slide my-4">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="container-fluid">
+                <div class="row g-2">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media32.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media31.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media30.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media29.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media28.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media27.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="container-fluid">
+                <div class="row g-2">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media26.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media25.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media24.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media23.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media22.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media21.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="container-fluid">
+                <div class="row g-2">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media20.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media19.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media18.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media17.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media16.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media15.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#carouselAgain"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#carouselAgain"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="container-fluid my-5">
+        <h3>New Releases</h3>
+        <div id="carouselNew" class="carousel slide my-4">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="container-fluid">
+                <div class="row g-2">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media2.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media3.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media4.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media5.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media6.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media7.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="container-fluid">
+                <div class="row g-2">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media8.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media9.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media21.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media29.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media16.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media20.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="container-fluid">
+                <div class="row g-2">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media27.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media30.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media25.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media23.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media28.jpg"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-2">
+                    <img
+                      src="./assets/media/media31.webp"
+                      alt="thumbnail"
+                      class="d-block w-100 rounded-1"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#carouselNew"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#carouselNew"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="d-flex justify-content-center">
+      <div class="container-fluid d-flex flex-column flex-wrap w-75">
+        <div>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="28"
+            height="28"
+            fill="currentColor"
+            class="bi bi-facebook text-secondary me-3 my-4"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"
+            />
+          </svg>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="28"
+            height="28"
+            fill="currentColor"
+            class="bi bi-instagram text-secondary me-3 my-4"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+            />
+          </svg>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="28"
+            height="28"
+            fill="currentColor"
+            class="bi bi-twitter-x text-secondary me-3 my-4"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"
+            />
+          </svg>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="28"
+            height="28"
+            fill="currentColor"
+            class="bi bi-youtube text-secondary me-3 my-4"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+            />
+          </svg>
+        </div>
+        <div class="row">
+          <div
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 text-secondary small"
+          >
+            Audio and Subtitles
+          </div>
+          <div
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 text-secondary small"
+          >
+            Audio Description
+          </div>
+          <div
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 text-secondary small"
+          >
+            Help Center
+          </div>
+          <div
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 text-secondary small"
+          >
+            Gift Cards
+          </div>
+        </div>
+        <div class="row">
+          <div
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 text-secondary small"
+          >
+            Media Center
+          </div>
+          <div
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 text-secondary small"
+          >
+            Investor Relations
+          </div>
+          <div
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 text-secondary small"
+          >
+            Jobs
+          </div>
+          <div
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 text-secondary small"
+          >
+            Terms of Use
+          </div>
+        </div>
+        <div class="row">
+          <div
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 text-secondary small"
+          >
+            Privacy
+          </div>
+          <div
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 text-secondary small"
+          >
+            Legal Notice
+          </div>
+          <div
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 text-secondary small"
+          >
+            Cookie Preferences
+          </div>
+          <div
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 text-secondary small"
+          >
+            Corporate Information
+          </div>
+        </div>
+        <div class="row">
+          <div class="col text-secondary small">Contact Us</div>
+        </div>
+        <div>
+          <button
+            type="button"
+            class="btn btn-dark border border-secondary mt-4 mb-3 text-secondary"
+          >
+            Service Code
+          </button>
+        </div>
+        <div>
+          <p class="text-secondary small">
+            &copy; 1997-2026 Netflix, inc. {i-0d00fcda2fdf9c0de}
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
