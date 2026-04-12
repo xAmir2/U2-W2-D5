@@ -12,10 +12,10 @@
     />
     <link rel="stylesheet" href="./assets/style.css" />
   </head>
-  <body class="bg-dark">
+  <body class="bg-black">
     <header>
       <nav
-        class="navbar bg-dark border-bottom border-body navbar-expand-lg"
+        class="navbar bg-black border-bottom border-body navbar-expand-lg"
         data-bs-theme="dark"
       >
         <div class="container-fluid">
@@ -57,7 +57,7 @@
             </ul>
             <form class="d-flex" role="search">
               <input
-                class="form-control me-2 bg-dark border-0"
+                class="form-control me-2 bg-black border-0"
                 type="search"
                 placeholder=""
                 aria-label="Search"
@@ -77,12 +77,25 @@
                 </svg>
               </button>
             </form>
-            <li class="nav-item mx-1">
+            <li class="nav-item mx-1 d-none d-lg-block">
               <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                 <a class="nav-link text-light" href="#">KIDS</a>
               </ul>
             </li>
-
+            <div>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-bell-fill text-light mx-3 d-none d-lg-block"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2m.995-14.901a1 1 0 1 0-1.99 0A5 5 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901"
+                />
+              </svg>
+            </div>
             <img
               src="./assets/avatar.png"
               alt="avatar"
@@ -253,7 +266,8 @@
         </div>
       </div>
     </main>
-    <footer class="d-flex justify-content-center">
+    <footer class="d-flex justify-content-center border-top border-secondary mt-4">
+      
       <div class="container-fluid d-flex flex-column flex-wrap w-75">
         <div>
           <svg

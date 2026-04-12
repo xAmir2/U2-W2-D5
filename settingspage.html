@@ -15,7 +15,7 @@
   <body style="background: color #f3f3f3">
     <header>
       <nav
-        class="navbar bg-dark border-bottom border-body navbar-expand-lg"
+        class="navbar bg-black border-bottom border-body navbar-expand-lg"
         data-bs-theme="dark"
       >
         <div class="container-fluid">
@@ -57,7 +57,7 @@
             </ul>
             <form class="d-flex" role="search">
               <input
-                class="form-control me-2 bg-dark border-0"
+                class="form-control me-2 bg-black border-0"
                 type="search"
                 placeholder=""
                 aria-label="Search"
@@ -77,7 +77,7 @@
                 </svg>
               </button>
             </form>
-            <li class="nav-item mx-1">
+            <li class="nav-item mx-1 d-none d-lg-block">
               <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                 <a class="nav-link text-light" href="#">KIDS</a>
               </ul>
@@ -98,34 +98,20 @@
               aria-expanded="false"
             >
             </a>
-            <ul
-              class="dropdown-menu dropdown-menu-lg-end bg-light border-1 border-black"
-            >
+            <ul class="dropdown-menu dropdown-menu-lg-end">
               <li>
-                <a
-                  class="dropdown-item text-black white-a"
-                  href="./profilepage.html"
+                <a class="dropdown-item" href="./profilepage.html"
                   >Manage Profile</a
                 >
               </li>
               <li>
-                <a
-                  class="dropdown-item text-black white-a"
-                  href="./profilepage.html"
-                  >Account</a
-                >
+                <a class="dropdown-item" href="./profilepage.html">Account</a>
               </li>
               <li>
-                <a
-                  class="dropdown-item text-black white-a"
-                  href="./settingspage.html"
-                  >Settings</a
-                >
+                <a class="dropdown-item" href="./settingspage.html">Settings</a>
               </li>
-              <li><hr class="dropdown-divider bg-black" /></li>
-              <li>
-                <a class="dropdown-item text-black white-a" href="#">Log Out</a>
-              </li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><a class="dropdown-item" href="#">Log Out</a></li>
             </ul>
           </div>
         </div>
@@ -304,13 +290,16 @@
           <div class="row">
             <div class="col-md-4 offset-lg-4 text-primary">
               <a href="#" class="text-decoration-none d-block">Language</a>
-              <a href="#" class="text-decoration-none d-block">Playback settings</a
+              <a href="#" class="text-decoration-none d-block"
+                >Playback settings</a
               >
-              <a href="#" class="text-decoration-none d-block">Subtitle appearance</a
+              <a href="#" class="text-decoration-none d-block"
+                >Subtitle appearance</a
               >
             </div>
             <div class="col-md-4 text-primary">
-              <a href="#" class="text-decoration-none d-block">Viewing activity</a
+              <a href="#" class="text-decoration-none d-block"
+                >Viewing activity</a
               >
               <a href="#" class="text-decoration-none d-block">Ratings</a>
             </div>
@@ -318,7 +307,7 @@
         </div>
       </div>
     </main>
-     <footer class="d-flex justify-content-center bg-dark">
+    <footer class="d-flex justify-content-center bg-black">
       <div class="container-fluid d-flex flex-column flex-wrap w-75">
         <div>
           <svg
@@ -374,71 +363,93 @@
           <div
             class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 small"
           >
-           <a href="#" class="text-decoration-none text-secondary"> Audio and Subtitles</a>
+            <a href="#" class="text-decoration-none text-secondary">
+              Audio and Subtitles</a
+            >
           </div>
           <div
-            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0  small"
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 small"
           >
-            <a href="#" class="text-decoration-none text-secondary">Audio Description</a> 
+            <a href="#" class="text-decoration-none text-secondary"
+              >Audio Description</a
+            >
           </div>
           <div
-            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0  small"
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 small"
           >
-            <a href="#" class="text-decoration-none text-secondary">Help Center</a>
+            <a href="#" class="text-decoration-none text-secondary"
+              >Help Center</a
+            >
           </div>
           <div
-            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0  small"
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 small"
           >
-            <a href="#" class="text-decoration-none text-secondary"> Gift Cards</a>
+            <a href="#" class="text-decoration-none text-secondary">
+              Gift Cards</a
+            >
           </div>
         </div>
         <div class="row">
           <div
-            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0  small"
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 small"
           >
-            <a href="#" class="text-decoration-none text-secondary">Media Center</a>
+            <a href="#" class="text-decoration-none text-secondary"
+              >Media Center</a
+            >
           </div>
           <div
-            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0  small"
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 small"
           >
-            <a href="#" class="text-decoration-none text-secondary">Investor Relations</a>
+            <a href="#" class="text-decoration-none text-secondary"
+              >Investor Relations</a
+            >
           </div>
           <div
-            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0  small"
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 small"
           >
             <a href="#" class="text-decoration-none text-secondary">Jobs</a>
           </div>
           <div
-            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0  small"
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 small"
           >
-            <a href="#" class="text-decoration-none text-secondary">Terms of Use</a>
+            <a href="#" class="text-decoration-none text-secondary"
+              >Terms of Use</a
+            >
           </div>
         </div>
         <div class="row">
           <div
-            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0  small"
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 small"
           >
             <a href="#" class="text-decoration-none text-secondary">Privacy</a>
           </div>
           <div
-            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0  small"
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 small"
           >
-            <a href="#" class="text-decoration-none text-secondary">Legal Notice</a>
+            <a href="#" class="text-decoration-none text-secondary"
+              >Legal Notice</a
+            >
           </div>
           <div
-            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0  small"
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 small"
           >
-            <a href="#" class="text-decoration-none text-secondary">Cookie Preferences</a>
+            <a href="#" class="text-decoration-none text-secondary"
+              >Cookie Preferences</a
+            >
           </div>
           <div
-            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0  small"
+            class="col-12 text-center my-1 col-md-6 my-md-1 text-md-start col-lg my-lg-0 small"
           >
-            <a href="#" class="text-decoration-none text-secondary">Corporate Information</a>
+            <a href="#" class="text-decoration-none text-secondary"
+              >Corporate Information</a
+            >
           </div>
         </div>
         <div class="row">
           <div class="col text-secondary small">
-           <a href="#" class="text-decoration-none text-secondary">Contact Us</a> 
+            <a href="#" class="text-decoration-none text-secondary"
+              >Contact Us</a
+            >
           </div>
         </div>
         <div>
