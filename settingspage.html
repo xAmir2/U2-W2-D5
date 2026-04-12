@@ -83,36 +83,45 @@
               </ul>
             </li>
 
-            <img
-              src="./assets/avatar.png"
-              alt="avatar"
-              width="35px"
-              class="rounded-1 mx-1"
-            />
+            <div class="dropdown">
+              <button
+                class="btn p-0 border-0 d-flex align-items-center"
+                type="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                <img
+                  src="./assets/avatar.png"
+                  alt="avatar"
+                  width="35"
+                  class="rounded-1"
+                />
+              </button>
 
-            <a
-              class="nav-link dropdown-toggle text-light"
-              href="#"
-              role="button"
-              data-bs-toggle="dropdown"
-              aria-expanded="false"
-            >
-            </a>
-            <ul class="dropdown-menu dropdown-menu-lg-end">
-              <li>
-                <a class="dropdown-item" href="./profilepage.html"
-                  >Manage Profile</a
-                >
-              </li>
-              <li>
-                <a class="dropdown-item" href="./profilepage.html">Account</a>
-              </li>
-              <li>
-                <a class="dropdown-item" href="./settingspage.html">Settings</a>
-              </li>
-              <li><hr class="dropdown-divider" /></li>
-              <li><a class="dropdown-item" href="#">Log Out</a></li>
-            </ul>
+              <ul
+                class="dropdown-menu dropdown-menu-start dropdown-menu-lg-end"
+              >
+                <li>
+                  <a class="dropdown-item" href="./profilepage.html">
+                    Manage Profile
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./profilepage.html">
+                    Account
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="./settingspage.html">
+                    Settings
+                  </a>
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item text-danger" href="#">Log Out</a>
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </nav>
